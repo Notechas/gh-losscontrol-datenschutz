@@ -135,41 +135,82 @@
     </header>
     <main class="page" id="versionsverlauf">
       <h1>Versions<wbr>verlauf</h1>
-      <p class="intro">Die wichtigsten Änderungen seit August 2026.</p>
+      <p class="intro">Die wichtigsten Änderungen von der ersten Projektfassung bis 1.0.0. Entwicklungsstände und kleinere Korrekturen stehen bei ihrer Versionsreihe. Die Einträge folgen den tatsächlich dokumentierten Versionen.</p>
       <nav aria-label="Versionsreihen">
         <ol class="versions-index">
-          <li><a href="#version-0-6">0.6</a></li>
-          <li><a href="#version-0-5">0.5</a></li>
-          <li><a href="#version-0-4">0.4</a></li>
+          <li><a href="#version-1-0-0">1.0.0</a></li>
+          <li><a href="#version-0-7-1">0.7.1</a></li>
+          <li><a href="#version-0-7-0">0.7.0</a></li>
+          <li><a href="#version-0-6">0.6.0</a></li>
+          <li><a href="#version-0-5">0.5.0</a></li>
+          <li><a href="#version-0-4">0.4.0</a></li>
           <li><a href="#version-0-3">0.3</a></li>
-          <li><a href="#version-0-1">0.1</a></li>
+          <li><a href="#version-0-2">0.2</a></li>
+          <li><a href="#version-0-1">0.1.0</a></li>
         </ol>
       </nav>
       <article class="releases" aria-label="Entwicklung von GH-LossControl">
+      <section id="version-1-0-0" aria-labelledby="version-1-0-0-titel">
+        <h2 id="version-1-0-0-titel">1.0.0 · Klarer Einstieg und übersichtliche Aktionen</h2>
+        <p class="release-date">1. Dezember 2026 · Im geschlossenen Alpha-Test für Android veröffentlicht · Versionscode 30062</p>
+        <p>Im Browser auf dem Computer und am Handy führt eine Startseite zur Anmeldung. Die Schaltflächen im Produktkatalog und in der Filialverwaltung sind auch bei schmalen Ansichten übersichtlich angeordnet.</p>
+        <p>Beim Naturalrabatt zeigt die Anwendung die erfasste Einheit, wenn sie bekannt ist. Im Belegverlauf ist erkennbar, wann ein Eintrag erfasst wurde.</p>
+      </section>
+      <section id="version-0-7-1" aria-labelledby="version-0-7-1-titel">
+        <h2 id="version-0-7-1-titel">0.7.1 · Bedienung auf Handy, Tablet und Computer</h2>
+        <p class="release-date">November 2026 · Geschlossener Android-Test</p>
+        <p>Die Arbeitsflächen wurden auf kleinen und großen Bildschirmen besser aufeinander abgestimmt. Benutzername und Rolle sind leichter zu lesen. Dialoge bleiben im Querformat und bei geöffneter Tastatur besser bedienbar. Hinweise zu verfügbaren Aktualisierungen wurden präzisiert.</p>
+      </section>
+      <section id="version-0-7-0" aria-labelledby="version-0-7-0-titel">
+        <h2 id="version-0-7-0-titel">0.7.0 · Preisvergleich und Herstellerfälle</h2>
+        <p class="release-date">November 2026 · Geschlossener Android-Test</p>
+        <p>Die Filialarbeit und der Preisvergleich wurden übersichtlicher. Bestätigte Preisunterschiede können in MHD-Rückfragen berücksichtigt werden. Reklamationen lassen sich mit einem Herstellerfall verknüpfen. Das mobile Menü und die Anzeige der Gebinde wurden überarbeitet.</p>
+      </section>
       <section id="version-0-6" aria-labelledby="version-0-6-titel">
-        <h2 id="version-0-6-titel">0.6 · Eigener Bestand auf dem Gerät</h2>
+        <h2 id="version-0-6-titel">0.6.0 · Eigener Bestand auf dem Gerät</h2>
         <p class="release-date">November 2026 · Geschlossener Android-Test</p>
         <p>Eigene Artikel und MHD-Arbeitslisten bleiben im persönlichen Gerätebereich verschlüsselt gespeichert. Mit einer Sicherungsdatei lässt sich der Bestand auf einem anderen Gerät wiederherstellen. Die Testprofile mit Beispieldaten stehen weiterhin zur Verfügung.</p>
         <p>Bei der MHD-Erfassung können ein Strichcode gescannt, eine Verpackung fotografiert oder ein vorhandenes Foto ausgewählt werden. Die App liest den Verpackungstext auf dem Gerät. Welche Angaben zum Artikel übernommen werden, entscheidet das Filialteam.</p>
+        <p>Weitere Testpakete derselben Version verbesserten die Filialverwaltung, die MHD-Erfassung und die Bezirksübersicht.</p>
       </section>
       <section id="version-0-5" aria-labelledby="version-0-5-titel">
-        <h2 id="version-0-5-titel">0.5 · Wareneingänge und Reklamationen</h2>
-        <p class="release-date">Oktober bis November 2026 · Geschlossener Android-Test</p>
-        <p>Mengenberichtigungen und Reklamationen lassen sich mit Belegen dokumentieren. Bei vereinbarter Gratisware gehört der Durchgangsschein zur Absprache und der Lieferbeleg zum jeweiligen Wareneingang. Für die MHD-Kontrolle kam der Strichcodescan per Kamera hinzu.</p>
+        <h2 id="version-0-5-titel">0.5.0 · Wareneingänge und Reklamationen</h2>
+        <p class="release-date">Oktober bis November 2026 · Entwicklungsstand und geschlossene Android-Tests</p>
+        <ul>
+          <li><strong>0.5.0</strong> erweiterte die Erfassung von Wareneingängen, Mengenberichtigungen und Reklamationen mit Belegen.</li>
+          <li><strong>0.5.1</strong> verbesserte die Tastaturbedienung in Bestätigungsdialogen und die Anzeige von Fehlern beim Start.</li>
+          <li><strong>0.5.2</strong> hielt Artikel und Gebinde einer Rückgabe an die ursprüngliche Belegfassung gebunden.</li>
+          <li><strong>0.5.3 und 0.5.4</strong> überarbeiteten die Darstellung der Test-App. Dazu gehörten die App-Symbole und ein schärferes Logo auf hochauflösenden Displays.</li>
+          <li><strong>0.5.5</strong> ergänzte den Strichcodescan per Kamera in der MHD-Erfassung. Bei vereinbarter Gratisware gehört der Durchgangsschein zur Absprache und der Lieferbeleg zum jeweiligen Wareneingang.</li>
+        </ul>
       </section>
       <section id="version-0-4" aria-labelledby="version-0-4-titel">
-        <h2 id="version-0-4-titel">0.4 · Besuche und Aufträge</h2>
+        <h2 id="version-0-4-titel">0.4.0 · Besuche und Aufträge</h2>
         <p class="release-date">Oktober 2026 · Geschlossener Android-Test</p>
-        <p>Die Besuchsplanung wurde überarbeitet. Aufträge ließen sich zuordnen und Durchgänge mit Gesprächsnachweisen für die Abrechnung dokumentieren.</p>
+        <p>Die Besuchsplanung wurde überarbeitet. Aufträge ließen sich zuordnen und Durchgänge mit Gesprächsnachweisen für die Abrechnung dokumentieren. Eine Korrektur sorgte dafür, dass beim erneuten Öffnen eines Originals der zuletzt gespeicherte Klärungstext wieder angezeigt wird.</p>
       </section>
       <section id="version-0-3" aria-labelledby="version-0-3-titel">
         <h2 id="version-0-3-titel">0.3 · Originale und Nachweise</h2>
-        <p class="release-date">Oktober 2026 · Geschlossener Android-Test</p>
-        <p>Dateien und Nachrichtentexte konnten als Originale zu einem Vorgang erfasst werden. Übernommene Angaben blieben mit ihrer Fundstelle im Original verbunden. Die Android-App unterstützte eigene Durchgänge und Nachweise zu offenen Aufgaben.</p>
+        <p class="release-date">September bis Oktober 2026 · Vorführstände und geschlossener Android-Test</p>
+        <ul>
+          <li><strong>0.3.0-rc.1 bis 0.3.0-rc.14</strong> erprobten den Preisrechner und vereinfachte Schritte zur MHD-Erfassung. Weitere Vorführstände ergänzten persönliche Filialzugänge, Nachweise und die Herstellerkommunikation.</li>
+          <li><strong>0.3.1</strong> gliederte die Inhaltsbereiche übersichtlicher.</li>
+          <li><strong>0.3.2 bis 0.3.6</strong> verbesserten die Erfassung von Dateien und Nachrichtentexten als Originale. Originale ließen sich erneut öffnen. Übernommene Angaben blieben mit ihrer Fundstelle verbunden.</li>
+          <li><strong>0.3.8 bis 0.3.10</strong> vereinheitlichten die Oberfläche und verbesserten Ladehinweise und die Prüfung von Angaben aus Originalen.</li>
+          <li><strong>0.3.11</strong> ergänzte eigene Durchgänge und machte Nachweise zu offenen Aufgaben in der Test-App nutzbar.</li>
+        </ul>
+      </section>
+      <section id="version-0-2" aria-labelledby="version-0-2-titel">
+        <h2 id="version-0-2-titel">0.2 · Stammdaten und MHD-Regeln</h2>
+        <p class="release-date">August bis September 2026 · Entwicklungsstände</p>
+        <ul>
+          <li><strong>0.2.0-dev.1 bis 0.2.0-dev.5</strong> erweiterten die Kontoprüfung, Herstellerkommunikation und Stammdatenimporte. Verkaufseinheiten und MHD-Preisempfehlungen wurden ausgebaut.</li>
+          <li><strong>0.2.0-dev.6 bis 0.2.0-dev.10</strong> verbesserten die Einrichtung und die Bedienung auf dem Handy, ergänzten das zentrale MHD-Regelwerk und führten feste Testprofile für die Offline-Vorführung ein.</li>
+        </ul>
       </section>
       <section id="version-0-1" aria-labelledby="version-0-1-titel">
-        <h2 id="version-0-1-titel">0.1 · Erste Filialübersicht</h2>
-        <p class="release-date">23. August 2026 · Erste Projektfassung</p>
+        <h2 id="version-0-1-titel">0.1.0 · Erste Filialübersicht</h2>
+        <p class="release-date">23. August 2026 · Erste dokumentierte Projektfassung</p>
         <p>Die Filialübersicht bündelte Abschriften, MHD-Arbeitslisten, Filialnotizen und Herstellerfälle. Beim Rundgang erfasste das Filialteam Artikel, Gebinde, Menge und Mindesthaltbarkeitsdatum.</p>
       </section>
       </article>

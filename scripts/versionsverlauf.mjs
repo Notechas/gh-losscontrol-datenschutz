@@ -5,6 +5,13 @@ const destination = new URL('versionsverlauf/index.html', root);
 const canonical = 'https://notechas.github.io/gh-losscontrol-datenschutz/';
 const newline = '\n';
 
+const existingSectionIds = new Map([
+  ['0.1.0', 'version-0-1'],
+  ['0.4.0', 'version-0-4'],
+  ['0.5.0', 'version-0-5'],
+  ['0.6.0', 'version-0-6'],
+]);
+
 function escapeHtml(text) {
   return text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 }
@@ -38,7 +45,8 @@ function entryFor(block) {
     throw new Error('Ein Versionsabschnitt benötigt Überschrift, Datum und Beschreibung.');
   }
   const shortTitle = title.split(' · ')[0];
-  const id = 'version-' + shortTitle.toLocaleLowerCase('de-DE').replaceAll(/[^a-z0-9]+/gu, '-').replace(/-$/u, '');
+  const slug = shortTitle.toLocaleLowerCase('de-DE').replaceAll(/[^a-z0-9]+/gu, '-').replace(/-$/u, '');
+  const id = existingSectionIds.get(shortTitle) ?? 'version-' + slug;
   return { title, date, shortTitle, id, html: paragraphs(rest.join('\n\n')) };
 }
 
