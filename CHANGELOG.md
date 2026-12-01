@@ -1,12 +1,12 @@
 # Versionsverlauf
 
-Die wichtigsten Änderungen von der ersten Projektfassung bis 1.0.0. Entwicklungsstände und kleinere Korrekturen stehen bei ihrer Versionsreihe. Die Einträge folgen den tatsächlich dokumentierten Versionen.
+GH-LossControl begann im August 2026 mit einer Filialübersicht. Danach kamen das MHD-Regelwerk, die Bearbeitung von Originalbelegen und der eigene Gerätebestand hinzu. Oben steht die neueste Testfassung. Kleinere Korrekturen und Testpakete stehen bei der Version, zu der sie gehören. Die Nummern stammen aus den damaligen Entwicklungs- und Testständen.
 
-## 1.0.0 · Klarer Einstieg und übersichtliche Aktionen
+## 1.0.0 · Web-Anmeldung, Produktliste und Gebinde
 
 1. Dezember 2026 · Im geschlossenen Alpha-Test für Android veröffentlicht · Versionscode 30062
 
-Im Browser auf dem Computer und am Handy führt eine Startseite zur Anmeldung. Die Schaltflächen im Produktkatalog und in der Filialverwaltung sind auch bei schmalen Ansichten übersichtlich angeordnet.
+Auf dem Computer und am Handy führt im Browser eine neue Startseite zur Anmeldung. In der Produktliste und der Filialverwaltung stehen Symbole und Beschriftungen auch dann auf gleicher Höhe, wenn der Text umbricht.
 
 Beim Naturalrabatt zeigt die Anwendung die erfasste Einheit, wenn sie bekannt ist. Im Belegverlauf ist erkennbar, wann ein Eintrag erfasst wurde.
 
@@ -14,13 +14,13 @@ Beim Naturalrabatt zeigt die Anwendung die erfasste Einheit, wenn sie bekannt is
 
 November 2026 · Geschlossener Android-Test
 
-Die Arbeitsflächen wurden auf kleinen und großen Bildschirmen besser aufeinander abgestimmt. Benutzername und Rolle sind leichter zu lesen. Dialoge bleiben im Querformat und bei geöffneter Tastatur besser bedienbar. Hinweise zu verfügbaren Aktualisierungen wurden präzisiert.
+Die Arbeitsflächen auf Handy, Tablet und Computer wurden übersichtlicher. Name und Rolle sind leichter zu lesen. Auch im Querformat und bei geöffneter Tastatur lassen sich Dialoge besser bedienen. Am 30. November war das Testpaket 30061 verfügbar. Es zeigte außerdem an, wenn eine neue Version bereitstand.
 
 ## 0.7.0 · Preisvergleich und Herstellerfälle
 
 November 2026 · Geschlossener Android-Test
 
-Die Filialarbeit und der Preisvergleich wurden übersichtlicher. Bestätigte Preisunterschiede können in MHD-Rückfragen berücksichtigt werden. Reklamationen lassen sich mit einem Herstellerfall verknüpfen. Das mobile Menü und die Anzeige der Gebinde wurden überarbeitet.
+Die Filialarbeit und der Preisvergleich bekamen eine übersichtlichere Ansicht. Bestätigte Preisunterschiede können in eine MHD-Rückfrage einfließen. Reklamationen lassen sich mit einem Herstellerfall verknüpfen. Auf dem Handy wurden Menü und Gebindeanzeige überarbeitet.
 
 ## 0.6.0 · Eigener Bestand auf dem Gerät
 
@@ -28,7 +28,7 @@ November 2026 · Geschlossener Android-Test
 
 Eigene Artikel und MHD-Arbeitslisten bleiben im persönlichen Gerätebereich verschlüsselt gespeichert. Mit einer Sicherungsdatei lässt sich der Bestand auf einem anderen Gerät wiederherstellen. Die Testprofile mit Beispieldaten stehen weiterhin zur Verfügung.
 
-Bei der MHD-Erfassung können ein Strichcode gescannt, eine Verpackung fotografiert oder ein vorhandenes Foto ausgewählt werden. Die App liest den Verpackungstext auf dem Gerät. Welche Angaben zum Artikel übernommen werden, entscheidet das Filialteam.
+Bei der MHD-Erfassung kann das Filialteam einen Strichcode scannen, die Verpackung fotografieren oder ein vorhandenes Foto auswählen. Die App liest den Verpackungstext auf dem Gerät. Das Filialteam entscheidet, welche Angaben es übernimmt.
 
 Weitere Testpakete derselben Version verbesserten die Filialverwaltung, die MHD-Erfassung und die Bezirksübersicht.
 
@@ -38,7 +38,7 @@ Oktober bis November 2026 · Entwicklungsstand und geschlossene Android-Tests
 
 - **0.5.0** erweiterte die Erfassung von Wareneingängen, Mengenberichtigungen und Reklamationen mit Belegen.
 - **0.5.1** verbesserte die Tastaturbedienung in Bestätigungsdialogen und die Anzeige von Fehlern beim Start.
-- **0.5.2** hielt Artikel und Gebinde einer Rückgabe an die ursprüngliche Belegfassung gebunden.
+- Seit **0.5.2** bleiben Artikel und Gebinde einer Rückgabe der ursprünglichen Belegfassung zugeordnet.
 - **0.5.3 und 0.5.4** überarbeiteten die Darstellung der Test-App. Dazu gehörten die App-Symbole und ein schärferes Logo auf hochauflösenden Displays.
 - **0.5.5** ergänzte den Strichcodescan per Kamera in der MHD-Erfassung. Bei vereinbarter Gratisware gehört der Durchgangsschein zur Absprache und der Lieferbeleg zum jeweiligen Wareneingang.
 
@@ -46,7 +46,7 @@ Oktober bis November 2026 · Entwicklungsstand und geschlossene Android-Tests
 
 Oktober 2026 · Geschlossener Android-Test
 
-Die Besuchsplanung wurde überarbeitet. Aufträge ließen sich zuordnen und Durchgänge mit Gesprächsnachweisen für die Abrechnung dokumentieren. Eine Korrektur sorgte dafür, dass beim erneuten Öffnen eines Originals der zuletzt gespeicherte Klärungstext wieder angezeigt wird.
+Die Bezirksleitung konnte ihre Filialbesuche planen. Aufträge ließen sich zuordnen. Gesprächsnachweise hielten die Angaben zu einem Durchgang für die Abrechnung fest. Beim erneuten Öffnen eines Originals erschien nach einer Korrektur wieder der zuletzt gespeicherte Klärungstext.
 
 ## 0.3 · Originale und Nachweise
 
